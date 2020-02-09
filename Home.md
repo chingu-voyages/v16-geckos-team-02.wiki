@@ -7,7 +7,7 @@ I want a virtual planning (dash)board that let's me pin up notes/reminders/dates
 
 So I can have just one app to organise my tasks, I can name/set clocks to know what time it is for my coworkers/team members and I can be kept updated on things.
 
-# MPV's
+# MPVs
 ## Goal
 **Our North Star (every function and feature in the application should reinforce this goal)**
 To create a personal productivity planning board that appears simple, quick, and easy to use.
