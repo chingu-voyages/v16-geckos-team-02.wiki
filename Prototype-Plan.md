@@ -33,3 +33,6 @@ Lets layout some suggestions for how to get our prototype started. Please add/ed
             - Reveal trash button in every widget
         - Deactivate widget removal 
             - Hide trash button in every widget
+
+# styling 
+For now we'll style mainly to position elements and remove default styles from buttons/links/inputs/textarea...
