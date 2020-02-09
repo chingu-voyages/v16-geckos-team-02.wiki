@@ -1,7 +1,7 @@
 Lets layout some suggestions for how to get our prototype started. Please add/edit if you think of anything.
 
 # sandbox
-Please use setup/prototype-sandbox as a base to begin the prototype and to edit/play/discuss how we might better setup our prototype
+Please use the setup/prototype-sandbox branch as a base to begin the prototype and to edit/play/discuss how we might better setup our prototype
 
 # needed features
 * a data store - this will be a central point to read/write data for dashboards and widgets, later we'll make this persistent by reading/writing to local storage.
