@@ -16,7 +16,7 @@ Please use the setup/prototype-sandbox branch as a base to begin the prototype a
 * Check out the mockup design [mockup in XD](https://xd.adobe.com/view/9aac29cf-3156-4cca-7fa8-f2eaf750a8ad-ec9d/) it's got more features then we'll do for the prototype but will give some idea of what we're aiming to do
 
 ## wireframe
-![dashboard-wireframe (2).png](https://images.zenhubusercontent.com/5e397fb29920ec321a6296ee/2ebf2283-3c1f-4e1c-83b0-aad5370fa71c)
+![dashboard-wireframe (2).png](https://images.zenhubusercontent.com/5e397fb29920ec321a6296ee/2ebf2283-3c1f-4e1c-83b0-aad5370fa71c) again it's got more features then we'll do for the prototype but will give some idea of what we're aiming to do
 
 ## flow (bare/needs)
 - Dashboard
