@@ -18,7 +18,7 @@ Please use the setup/prototype-sandbox branch as a base to begin the prototype a
 ## wireframe
 ![dashboard-wireframe (2).png](https://images.zenhubusercontent.com/5e397fb29920ec321a6296ee/2ebf2283-3c1f-4e1c-83b0-aad5370fa71c) again it's got more features then we'll do for the prototype but will give some idea of what we're aiming to do
 
-## flow (bare/needs)
+## flow
 - Dashboard
     - Dashboard Nav
         - Set a name/title 
